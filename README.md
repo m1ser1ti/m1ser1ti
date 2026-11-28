@@ -19,18 +19,18 @@ the tests and the README. Right now I'm into native macOS apps, local AI and app
       <sub><b>Swift · SwiftUI · C · 112 tests</b></sub>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/m1ser1ti/profscope">🎓 ProfScope</a></h4>
-      Anonymous professor reviews written by students. Every review is checked by a local AI model
-      before it goes live.
-      <br><br>
-      <sub><b>Python · Flask · PostgreSQL · Redis · Ollama · 258 tests</b></sub>
-    </td>
-    <td width="33%" valign="top">
       <h4><a href="https://github.com/m1ser1ti/smartheat">🌡️ SmartHeat</a></h4>
       Forecasts room temperature to stop overheating in centrally heated buildings. 0.08 °C error one hour
       ahead. CECECO Clean Energy Hackathon.
       <br><br>
       <sub><b>Python · LightGBM · SwiftUI</b></sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/m1ser1ti/profscope">🎓 ProfScope</a></h4>
+      Anonymous professor reviews written by students. Every review is checked by a local AI model
+      before it goes live.
+      <br><br>
+      <sub><b>Python · Flask · PostgreSQL · Redis · Ollama · 258 tests</b></sub>
     </td>
   </tr>
 </table>
