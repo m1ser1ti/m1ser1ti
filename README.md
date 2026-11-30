@@ -19,7 +19,7 @@ the tests and the README. Right now I'm into native macOS apps, local AI and app
       <sub><b>Swift · SwiftUI · C · 112 tests</b></sub>
     </td>
     <td width="33%" valign="top">
-      <h4><a href="https://github.com/m1ser1ti/smartheat">🌡️ SmartHeat</a></h4>
+      <h4><a href="https://github.com/m1ser1ti/heatguard">🌡️ HeatGuard</a></h4>
       Forecasts room temperature to stop overheating in centrally heated buildings. 0.08 °C error one hour
       ahead. CECECO Clean Energy Hackathon.
       <br><br>
